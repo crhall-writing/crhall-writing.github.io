@@ -15,7 +15,7 @@ eventually couldn’t make do
 and I suppose that’s just how it goes  
 when you’re used to searching around  
 
-for some profound 
+for some profound   
 main-character-worthy  
 story written in the glory  
 
