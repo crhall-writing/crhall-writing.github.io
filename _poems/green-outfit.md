@@ -4,7 +4,7 @@ date: 2026-12-17
 layout: poem
 ---
 so where’d your literary and philosophical principles go, this time?   
-did they get swept by the breeze in the east  
+did they get upswept by the breeze in the east  
 or did they die when she came back from the west?  
 
 I did my best to guess what could’ve caused this  
