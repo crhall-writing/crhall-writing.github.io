@@ -3,7 +3,7 @@ title: green outfit
 date: 2026-12-17
 layout: poem
 ---
-so where’d your literary and philosophical principles go, this time? 
+so where’d your literary and philosophical principles go, this time?   
 did they get swept by the breeze in the east  
 or did they die when she came back from the west?  
 
