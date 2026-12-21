@@ -25,7 +25,7 @@ or coworkers-to-lovers
 
 thing you’d read from cover-to-cover  
 ’til your eyes bleed  
-taped open, gawking at another  
+taped open, gaping at another  
 
 then another  
 
